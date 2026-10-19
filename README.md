@@ -1,0 +1,2 @@
+# RAG_reseach_paper_generation
+基于RAG的投研报告分析系统
