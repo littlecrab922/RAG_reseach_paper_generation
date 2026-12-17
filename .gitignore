@@ -1,0 +1,36 @@
+# Environment & secrets (never commit real keys or passwords)
+.env
+.env.*
+!.env.example
+**/.env
+!**/.env.example
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# Java / Maven
+server/target/
+*.log
+
+# Python
+ai-service/.venv/
+ai-service/venv/
+ai-service/.pytest_cache/
+ai-service/.ruff_cache/
+ai-service/src/*.egg-info/
+**/__pycache__/
+*.py[cod]
+
+# Node / Vue
+web/node_modules/
+web/dist/
+web/.vite/
+
+# Local temporary uploads / eval cache
+tmp/
+*.tmp
