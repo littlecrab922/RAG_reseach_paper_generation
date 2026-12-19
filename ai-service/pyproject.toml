@@ -10,7 +10,13 @@ readme = "README.md"
 requires-python = ">=3.12,<3.14"
 dependencies = [
     "fastapi>=0.115,<1.0",
+    "onnxruntime>=1.20,<2.0",
+    "pillow>=11.0,<13.0",
     "pydantic-settings>=2.7,<3.0",
+    "pymupdf>=1.25,<2.0",
+    "python-docx>=1.1,<2.0",
+    "python-multipart>=0.0.20,<1.0",
+    "rapidocr>=2.0,<4.0",
     "uvicorn[standard]>=0.34,<1.0",
 ]
 
@@ -34,4 +40,7 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["ai_service"]
 
