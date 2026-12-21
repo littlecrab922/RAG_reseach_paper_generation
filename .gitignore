@@ -32,5 +32,6 @@ web/dist/
 web/.vite/
 
 # Local temporary uploads / eval cache
+dataset/
 tmp/
 *.tmp
